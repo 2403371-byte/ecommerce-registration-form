@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Commerce Business Registration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .registration-box {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 520px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #4b3c8c;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: 600;
+            color: #444;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 11px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 28px;
+            padding: 13px;
+            font-size: 16px;
+            font-weight: bold;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            color: #ffffff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+
+        .note {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 13px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<div class="registration-box">
+    <h2>E-Commerce Business Registration</h2>
+
+    <form>
+        <label for="businessName">Business Name</label>
+        <input type="text" id="businessName" required>
+
+        <label for="ownerName">Owner Name</label>
+        <input type="text" id="ownerName" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" minlength="6" required>
+
+        <label for="country">Country of Origin</label>
+        <select id="country" required>
+            <option value="">Select Country</option>
+            <option>Afghanistan</option>
+            <option>Argentina</option>
+            <option>Australia</option>
+            <option>Bangladesh</option>
+            <option>Brazil</option>
+            <option>Canada</option>
+            <option>China</option>
+            <option>France</option>
+            <option>Germany</option>
+            <option>India</option>
+            <option>Indonesia</option>
+            <option>Italy</option>
+            <option>Japan</option>
+            <option>Kenya</option>
+            <option>Malaysia</option>
+            <option>Mexico</option>
+            <option>Netherlands</option>
+            <option>Nigeria</option>
+            <option>Pakistan</option>
+            <option>Philippines</option>
+            <option>Russia</option>
+            <option>Saudi Arabia</option>
+            <option>Singapore</option>
+            <option>South Africa</option>
+            <option>South Korea</option>
+            <option>Spain</option>
+            <option>Sri Lanka</option>
+            <option>Sweden</option>
+            <option>Switzerland</option>
+            <option>Thailand</option>
+            <option>Turkey</option>
+            <option>United Arab Emirates</option>
+            <option>United Kingdom</option>
+            <option>United States</option>
+            <option>Vietnam</option>
+            <option>Zimbabwe</option>
+            <option>Other</option>
+        </select>
+
+        <label for="website">Business Website</label>
+        <input type="url" id="website" placeholder="https://example.com">
+
+        <button type="submit">Register Business</button>
+    </form>
+
+    <div class="note">
+        © 2026 E-Commerce Platform
+    </div>
+</div>
+
+</body>
+</html>
